@@ -1,5 +1,7 @@
 # ATLAS — Intelligent Personal Assistant
 
+[![ATLAS CI](https://github.com/bebottaluz/ATLAS/actions/workflows/ci.yml/badge.svg)](https://github.com/bebottaluz/ATLAS/actions/workflows/ci.yml)
+
 ## Overview
 
 ATLAS is a personal assistant project built with Python
